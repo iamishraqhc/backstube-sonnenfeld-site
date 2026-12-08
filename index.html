@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Backstube Sonnenfeld – Familienbäckerei in Musterstadt</title>
+  <meta name="title-en" content="Backstube Sonnenfeld – Family bakery in Musterstadt">
+  <meta name="description" content="Familienbäckerei in Musterstadt seit 1987: Brot, Brötchen, Brezeln und Kuchen. Kuchen einfach per E-Mail vorbestellen.">
+  <meta name="theme-color" content="#FFFDF8">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Picks the saved language before the page is drawn, so it doesn't flicker -->
+  <script>document.documentElement.className = 'js'; try { if (localStorage.getItem('bs-lang') === 'en') document.documentElement.lang = 'en'; } catch (e) {}</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.svg" alt="" width="44" height="44">
+        <span class="brand-name">Backstube <strong>Sonnenfeld</strong></span>
+      </a>
+      <div class="header-tools">
+        <button class="pill-button lang-switch" type="button" data-lang-switch>English</button>
+        <button class="pill-button menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-button>
+          <span class="menu-icon" aria-hidden="true"></span><span class="menu-label"><span lang="de">Menü</span><span lang="en">Menu</span></span>
+        </button>
+      </div>
+      <nav id="site-nav" class="site-nav" aria-label="Hauptmenü" data-aria-de="Hauptmenü" data-aria-en="Main menu">
+        <ul>
+        <li><a href="index.html" aria-current="page"><span lang="de">Start</span><span lang="en">Home</span></a></li>
+        <li><a href="ueber-uns.html"><span lang="de">Über uns</span><span lang="en">About us</span></a></li>
+        <li><a href="sortiment.html"><span lang="de">Sortiment</span><span lang="en">Our range</span></a></li>
+        <li><a href="oeffnungszeiten.html"><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></a></li>
+        <li><a href="bestellen.html"><span lang="de">Kuchen bestellen</span><span lang="en">Order a cake</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <!-- ===== Christmas banner: delete this whole block (down to "end Christmas banner") after Christmas ===== -->
+    <a class="season-banner" href="bestellen.html?kuchen=stollen">
+      <span class="wrap season-banner-inner">
+        <svg class="season-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.3l7.1-.7z"/></svg>
+        <span class="season-text"><span lang="de"><strong>Weihnachtszeit in der Backstube:</strong> Christstollen jetzt vorbestellen</span><span lang="en"><strong>Christmas at the bakery:</strong> pre-order your Stollen now</span></span>
+        <span class="season-arrow" aria-hidden="true">→</span>
+      </span>
+    </a>
+    <!-- ===== end Christmas banner ===== -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <!-- Opening hours button: only shown on phones and small tablets -->
+          <a class="hours-button" href="oeffnungszeiten.html">
+            <svg class="hours-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+            <span class="hours-button-text">
+              <strong><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></strong>
+              <span class="hours-button-status" data-open-status hidden></span>
+            </span>
+            <span class="hours-button-arrow" aria-hidden="true">→</span>
+          </a>
+          <p class="eyebrow"><span lang="de">Familienbäckerei in Musterstadt</span><span lang="en">Family bakery in Musterstadt</span></p>
+          <h1><span lang="de">Frisch gebacken.<br>Seit 1987.</span><span lang="en">Freshly baked.<br>Since 1987.</span></h1>
+          <p class="lead"><span lang="de">Jeden Morgen backen wir in der Lindenstraße Brot, Brötchen und Kuchen – von Hand, mit Zeit und guten Zutaten.</span><span lang="en">Every morning we bake bread, rolls and cakes on Lindenstraße – by hand, with time and good ingredients.</span></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="sortiment.html"><span lang="de">Unser Sortiment</span><span lang="en">See what we bake</span></a>
+            <a class="btn btn-secondary" href="bestellen.html"><span lang="de">Kuchen vorbestellen</span><span lang="en">Pre-order a cake</span></a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="img/laden.svg" alt="" width="480" height="380">
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="heute-titel">
+      <div class="card status-card">
+        <div>
+          <h2 id="heute-titel"><span lang="de">Heute für Sie da</span><span lang="en">Visit us today</span></h2>
+          <p class="open-status" data-open-status hidden></p>
+          <noscript><p><span lang="de">Mo–Fr 6:30–18:00 Uhr, Sa 7:00–13:00 Uhr</span><span lang="en">Mon–Fri 6:30 am – 6:00 pm, Sat 7:00 am – 1:00 pm</span></p></noscript>
+        </div>
+        <ul class="quick-facts">
+          <li>Lindenstraße 12, 12345 Musterstadt</li>
+          <li><a href="tel:+491234567890">0123 4567890</a></li>
+        </ul>
+        <a class="text-link" href="oeffnungszeiten.html"><span lang="de">Öffnungszeiten &amp; Anfahrt →</span><span lang="en">Opening hours &amp; directions →</span></a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span lang="de">Aus unserer Backstube</span><span lang="en">From our bakehouse</span></p>
+          <h2><span lang="de">Was Musterstadt bei uns am liebsten holt</span><span lang="en">What Musterstadt loves most</span></h2>
+        </div>
+        <ul class="product-grid">
+          <li class="product card">
+            <img src="img/sonnenkorn-brot.svg" alt="" width="200" height="150">
+            <div>
+              <h3><span lang="de">Sonnenkorn-Brot</span><span lang="en">Sonnenkorn loaf</span></h3>
+              <p class="price-line"><span class="price" data-price="4.20">4,20&nbsp;€</span> <span class="unit"><span lang="de">pro Laib</span><span lang="en">per loaf</span></span></p>
+              <p class="product-desc"><span lang="de">Unser Hausbrot mit Sonnenblumenkernen, Leinsamen und Kürbiskernen. Saftig und kräftig.</span><span lang="en">Our house loaf with sunflower, flax and pumpkin seeds. Moist and hearty.</span></p>
+            </div>
+          </li>
+          <li class="product card">
+            <img src="img/brezel.svg" alt="" width="200" height="150">
+            <div>
+              <h3><span lang="de">Brezel</span><span lang="en">Pretzel (Brezel)</span></h3>
+              <p class="price-line"><span class="price" data-price="0.90">0,90&nbsp;€</span> <span class="unit"><span lang="de">pro Stück</span><span lang="en">each</span></span></p>
+              <p class="product-desc"><span lang="de">Laugenbrezel mit grobem Salz: außen knusprig, innen weich.</span><span lang="en">Lye pretzel with coarse salt: crisp outside, soft inside.</span></p>
+            </div>
+          </li>
+          <li class="product card">
+            <img src="img/apfelkuchen.svg" alt="" width="200" height="150">
+            <div>
+              <h3><span lang="de">Apfelkuchen</span><span lang="en">Apple cake (Apfelkuchen)</span></h3>
+              <p class="price-line"><span class="price" data-price="2.80">2,80&nbsp;€</span> <span class="unit"><span lang="de">pro Stück</span><span lang="en">per slice</span></span></p>
+              <p class="product-desc"><span lang="de">Nach Familienrezept: saftige Äpfel auf Mürbeteig, mit Teiggitter.</span><span lang="en">Our family recipe: juicy apples on shortcrust with a lattice top.</span></p>
+            </div>
+          </li>
+        </ul>
+        <p class="actions"><a class="btn btn-secondary" href="sortiment.html"><span lang="de">Ganzes Sortiment ansehen</span><span lang="en">See everything we bake</span></a></p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap split">
+        <img src="img/ofen.svg" alt="" width="480" height="360">
+        <div>
+          <p class="eyebrow"><span lang="de">Über uns</span><span lang="en">About us</span></p>
+          <h2><span lang="de">Eine Familie, ein Ofen, eine Straße</span><span lang="en">One family, one oven, one street</span></h2>
+          <p><span lang="de">Seit 1987 backt die Familie Sonnenfeld in der Lindenstraße. Unser Rezept ist bis heute einfach: gute Zutaten, Handarbeit und genug Zeit für den Teig.</span><span lang="en">The Sonnenfeld family has been baking on Lindenstraße since 1987. Our recipe is still simple: good ingredients, handwork and plenty of time for the dough.</span></p>
+          <p><a class="text-link" href="ueber-uns.html"><span lang="de">Unsere Geschichte lesen →</span><span lang="en">Read our story →</span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <div class="section">
+    <section class="wrap">
+      <div class="cta">
+        <div>
+          <h2><span lang="de">Ein Kuchen für Ihren Anlass?</span><span lang="en">A cake for your special day?</span></h2>
+          <p><span lang="de">Geburtstag, Kaffeetafel oder Büro: Bestellen Sie Ihren Kuchen mindestens zwei Tage vorher, wir backen ihn frisch für Sie.</span><span lang="en">Birthday, afternoon coffee or the office: order your cake at least two days ahead and we will bake it fresh for you.</span></p>
+        </div>
+        <div class="actions"><a class="btn btn-light" href="bestellen.html"><span lang="de">Kuchen vorbestellen</span><span lang="en">Pre-order a cake</span></a></div>
+      </div>
+    </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-brand">Backstube Sonnenfeld</p>
+        <p><span lang="de">Familienbäckerei in Musterstadt – seit 1987.</span><span lang="en">Family bakery in Musterstadt – since 1987.</span></p>
+      </div>
+      <div>
+        <h2 class="footer-title"><span lang="de">Kontakt</span><span lang="en">Contact</span></h2>
+        <address>
+          Lindenstraße 12<br>12345 Musterstadt<br>
+          <a href="tel:+491234567890">0123 4567890</a><br>
+          <a href="mailto:hallo@backstube-sonnenfeld.de">hallo@backstube-sonnenfeld.de</a>
+        </address>
+      </div>
+      <div>
+        <h2 class="footer-title"><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></h2>
+        <p><span lang="de">Mo–Fr: 6:30–18:00 Uhr<br>Sa: 7:00–13:00 Uhr<br>So: geschlossen</span><span lang="en">Mon–Fri: 6:30 am – 6:00 pm<br>Sat: 7:00 am – 1:00 pm<br>Sun: closed</span></p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 Backstube Sonnenfeld · <span lang="de">Fiktive Bäckerei, Beispielseite für ein Tutorial</span><span lang="en">Fictional bakery, example site for a tutorial</span></p>
+      <ul class="footer-links">
+        <li><a href="impressum.html"><span lang="de">Impressum</span><span lang="en">Legal notice</span></a></li>
+        <li><a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

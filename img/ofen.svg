@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M320 36c-10-10 10-16 0-26" stroke="#B79A78" stroke-width="4" fill="none"/>
+    <rect x="300" y="52" width="40" height="70" fill="#C9803E" stroke="#4A2F1B" stroke-width="4"/>
+    <rect x="294" y="44" width="52" height="12" rx="3" fill="#8C4E22" stroke="#4A2F1B" stroke-width="4"/>
+    <path d="M70 300V180C70 96 410 96 410 180V300Z" fill="#E9CFA8" stroke="#4A2F1B" stroke-width="4"/>
+    <path d="M110 152H160M200 136H260M320 152H370M92 200H140M340 200H390M95 250H140M340 250H385M135 152V176M230 136V158M345 152V176M115 200V224M365 200V224M118 250V274M362 250V274" stroke="#C9A27A" stroke-width="3" fill="none"/>
+    <path d="M160 300V236C160 176 320 176 320 236V300Z" fill="#4A2F1B" stroke="#4A2F1B" stroke-width="4"/>
+    <ellipse cx="240" cy="290" rx="62" ry="14" fill="#E07B39" opacity=".6"/>
+    <path d="M196 298C190 276 206 264 206 250C216 264 222 272 218 298Z" fill="#E0A548"/>
+    <path d="M230 298C222 268 242 252 242 234C256 254 264 274 254 298Z" fill="#F3C677"/>
+    <path d="M268 298C264 280 278 270 280 258C290 272 292 286 286 298Z" fill="#E0A548"/>
+    <rect x="50" y="300" width="380" height="34" rx="4" fill="#C9803E" stroke="#4A2F1B" stroke-width="4"/>
+    <path d="M84 300C84 276 134 276 134 300Z" fill="#D99A55" stroke="#4A2F1B" stroke-width="4"/>
+    <path d="M98 288l6 6M110 285l6 6M122 288l6 6" stroke="#4A2F1B" stroke-width="2.5"/>
+    <path d="M346 300C346 280 392 280 392 300Z" fill="#7A4A28" stroke="#4A2F1B" stroke-width="4"/>
+    <path d="M356 292l6 3 6-3 6 3 6-3" stroke="#EAD9BC" stroke-width="2.5" fill="none"/>
+    <path d="M40 334C44 270 46 230 52 186" stroke="#B4682D" stroke-width="4" fill="none"/>
+    <g fill="#E0A548" stroke="#4A2F1B" stroke-width="2">
+      <ellipse cx="45" cy="202" rx="8" ry="4" transform="rotate(-50 45 202)"/>
+      <ellipse cx="59" cy="206" rx="8" ry="4" transform="rotate(50 59 206)"/>
+      <ellipse cx="44" cy="218" rx="8" ry="4" transform="rotate(-50 44 218)"/>
+      <ellipse cx="58" cy="222" rx="8" ry="4" transform="rotate(50 58 222)"/>
+      <ellipse cx="43" cy="234" rx="8" ry="4" transform="rotate(-50 43 234)"/>
+      <ellipse cx="56" cy="238" rx="8" ry="4" transform="rotate(50 56 238)"/>
+      <ellipse cx="52" cy="186" rx="4" ry="8"/>
+    </g>
+    <path d="M20 334H460" stroke="#4A2F1B" stroke-width="4"/>
+  </g>
+</svg>

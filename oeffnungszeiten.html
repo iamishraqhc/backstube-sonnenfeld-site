@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Öffnungszeiten &amp; Anfahrt – Backstube Sonnenfeld</title>
+  <meta name="title-en" content="Opening hours &amp; directions – Backstube Sonnenfeld">
+  <meta name="description" content="Öffnungszeiten und Anfahrt: Backstube Sonnenfeld, Lindenstraße 12, 12345 Musterstadt.">
+  <meta name="theme-color" content="#FFFDF8">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Picks the saved language before the page is drawn, so it doesn't flicker -->
+  <script>document.documentElement.className = 'js'; try { if (localStorage.getItem('bs-lang') === 'en') document.documentElement.lang = 'en'; } catch (e) {}</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.svg" alt="" width="44" height="44">
+        <span class="brand-name">Backstube <strong>Sonnenfeld</strong></span>
+      </a>
+      <div class="header-tools">
+        <button class="pill-button lang-switch" type="button" data-lang-switch>English</button>
+        <button class="pill-button menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-button>
+          <span class="menu-icon" aria-hidden="true"></span><span class="menu-label"><span lang="de">Menü</span><span lang="en">Menu</span></span>
+        </button>
+      </div>
+      <nav id="site-nav" class="site-nav" aria-label="Hauptmenü" data-aria-de="Hauptmenü" data-aria-en="Main menu">
+        <ul>
+        <li><a href="index.html"><span lang="de">Start</span><span lang="en">Home</span></a></li>
+        <li><a href="ueber-uns.html"><span lang="de">Über uns</span><span lang="en">About us</span></a></li>
+        <li><a href="sortiment.html"><span lang="de">Sortiment</span><span lang="en">Our range</span></a></li>
+        <li><a href="oeffnungszeiten.html" aria-current="page"><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></a></li>
+        <li><a href="bestellen.html"><span lang="de">Kuchen bestellen</span><span lang="en">Order a cake</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="page-head">
+      <div class="wrap">
+        <p class="eyebrow"><span lang="de">Besuchen Sie uns</span><span lang="en">Visit us</span></p>
+        <h1><span lang="de">Öffnungszeiten &amp; Anfahrt</span><span lang="en">Opening hours &amp; directions</span></h1>
+        <p class="lead open-status" data-open-status hidden></p>
+      </div>
+    </section>
+
+    <section class="wrap split" style="align-items:start">
+      <div class="card">
+        <h2><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></h2>
+        <table class="hours">
+          <caption class="visually-hidden"><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></caption>
+          <tbody>
+            <tr data-days="1,2,3,4,5"><th scope="row"><span lang="de">Montag – Freitag</span><span lang="en">Monday – Friday</span></th><td><span lang="de">6:30 – 18:00 Uhr</span><span lang="en">6:30 am – 6:00 pm</span></td></tr>
+            <tr data-days="6"><th scope="row"><span lang="de">Samstag</span><span lang="en">Saturday</span></th><td><span lang="de">7:00 – 13:00 Uhr</span><span lang="en">7:00 am – 1:00 pm</span></td></tr>
+            <tr data-days="0"><th scope="row"><span lang="de">Sonntag</span><span lang="en">Sunday</span></th><td><span lang="de">geschlossen</span><span lang="en">closed</span></td></tr>
+          </tbody>
+        </table>
+        <p class="note" style="margin-top:1rem"><span lang="de">An Feiertagen können die Öffnungszeiten abweichen.</span><span lang="en">Opening hours may differ on public holidays.</span></p>
+      </div>
+      <div class="card">
+        <h2><span lang="de">So finden Sie uns</span><span lang="en">How to find us</span></h2>
+        <ul class="contact-list">
+          <li><address>Backstube Sonnenfeld<br>Lindenstraße 12<br>12345 Musterstadt</address></li>
+          <li><span lang="de">Telefon</span><span lang="en">Phone</span>: <a href="tel:+491234567890">0123 4567890</a></li>
+          <li><span lang="de">E-Mail</span><span lang="en">Email</span>: <a href="mailto:hallo@backstube-sonnenfeld.de">hallo@backstube-sonnenfeld.de</a></li>
+        </ul>
+        <p style="margin-top:1rem"><span lang="de">Wir sind nur wenige Schritte vom Marktplatz entfernt. Die Bushaltestelle „Lindenplatz“ liegt direkt gegenüber, und vor dem Laden können Sie Ihr Fahrrad abstellen.</span><span lang="en">We are just a few steps from the market square. The “Lindenplatz” bus stop is right across the street, and you can leave your bike in front of the shop.</span></p>
+      </div>
+    </section>
+
+    <section class="wrap section" style="padding-bottom:0">
+      <figure class="map">
+        <img src="img/karte.svg" alt="" width="480" height="320">
+        <figcaption><span lang="de">Gezeichneter Lageplan: die Backstube in der Lindenstraße, zwischen Marktplatz und Stadtpark. Musterstadt ist erfunden, daher gibt es keine echte Karte.</span><span lang="en">Hand-drawn map: the bakery on Lindenstraße, between the market square and the town park. Musterstadt is made up, so there is no real map.</span></figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-brand">Backstube Sonnenfeld</p>
+        <p><span lang="de">Familienbäckerei in Musterstadt – seit 1987.</span><span lang="en">Family bakery in Musterstadt – since 1987.</span></p>
+      </div>
+      <div>
+        <h2 class="footer-title"><span lang="de">Kontakt</span><span lang="en">Contact</span></h2>
+        <address>
+          Lindenstraße 12<br>12345 Musterstadt<br>
+          <a href="tel:+491234567890">0123 4567890</a><br>
+          <a href="mailto:hallo@backstube-sonnenfeld.de">hallo@backstube-sonnenfeld.de</a>
+        </address>
+      </div>
+      <div>
+        <h2 class="footer-title"><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></h2>
+        <p><span lang="de">Mo–Fr: 6:30–18:00 Uhr<br>Sa: 7:00–13:00 Uhr<br>So: geschlossen</span><span lang="en">Mon–Fri: 6:30 am – 6:00 pm<br>Sat: 7:00 am – 1:00 pm<br>Sun: closed</span></p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 Backstube Sonnenfeld · <span lang="de">Fiktive Bäckerei, Beispielseite für ein Tutorial</span><span lang="en">Fictional bakery, example site for a tutorial</span></p>
+      <ul class="footer-links">
+        <li><a href="impressum.html"><span lang="de">Impressum</span><span lang="en">Legal notice</span></a></li>
+        <li><a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

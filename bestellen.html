@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kuchen vorbestellen – Backstube Sonnenfeld</title>
+  <meta name="title-en" content="Pre-order a cake – Backstube Sonnenfeld">
+  <meta name="description" content="Apfelkuchen oder Käsekuchen bei der Backstube Sonnenfeld vorbestellen, ganz einfach per E-Mail.">
+  <meta name="theme-color" content="#FFFDF8">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Picks the saved language before the page is drawn, so it doesn't flicker -->
+  <script>document.documentElement.className = 'js'; try { if (localStorage.getItem('bs-lang') === 'en') document.documentElement.lang = 'en'; } catch (e) {}</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.svg" alt="" width="44" height="44">
+        <span class="brand-name">Backstube <strong>Sonnenfeld</strong></span>
+      </a>
+      <div class="header-tools">
+        <button class="pill-button lang-switch" type="button" data-lang-switch>English</button>
+        <button class="pill-button menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-button>
+          <span class="menu-icon" aria-hidden="true"></span><span class="menu-label"><span lang="de">Menü</span><span lang="en">Menu</span></span>
+        </button>
+      </div>
+      <nav id="site-nav" class="site-nav" aria-label="Hauptmenü" data-aria-de="Hauptmenü" data-aria-en="Main menu">
+        <ul>
+        <li><a href="index.html"><span lang="de">Start</span><span lang="en">Home</span></a></li>
+        <li><a href="ueber-uns.html"><span lang="de">Über uns</span><span lang="en">About us</span></a></li>
+        <li><a href="sortiment.html"><span lang="de">Sortiment</span><span lang="en">Our range</span></a></li>
+        <li><a href="oeffnungszeiten.html"><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></a></li>
+        <li><a href="bestellen.html" aria-current="page"><span lang="de">Kuchen bestellen</span><span lang="en">Order a cake</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="page-head">
+      <div class="wrap">
+        <p class="eyebrow"><span lang="de">Kuchen bestellen</span><span lang="en">Order a cake</span></p>
+        <h1><span lang="de">Kuchen vorbestellen</span><span lang="en">Pre-order a cake</span></h1>
+        <p class="lead"><span lang="de">Für Geburtstage, Kaffeetafeln oder einfach so: Bestellen Sie mindestens zwei Tage vorher, dann backen wir Ihren Kuchen frisch.</span><span lang="en">For birthdays, afternoon coffee or just because: order at least two days ahead and we will bake your cake fresh.</span></p>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <ol class="steps">
+        <li><span><strong><span lang="de">Formular ausfüllen</span><span lang="en">Fill in the form</span></strong><span lang="de">Kuchen, Abholtag und Ihre Telefonnummer.</span><span lang="en">Cake, pick-up day and your phone number.</span></span></li>
+        <li><span><strong><span lang="de">E-Mail absenden</span><span lang="en">Send the email</span></strong><span lang="de">Ihr E-Mail-Programm öffnet sich mit der fertigen Bestellung.</span><span lang="en">Your email app opens with the order already written.</span></span></li>
+        <li><span><strong><span lang="de">Bestätigung erhalten</span><span lang="en">Get our confirmation</span></strong><span lang="de">Wir bestätigen Ihre Bestellung per E-Mail oder Telefon.</span><span lang="en">We confirm your order by email or phone.</span></span></li>
+      </ol>
+    </section>
+
+    <section class="wrap section order-layout">
+      <div>
+        <form id="order-form" class="form card" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-name"><span lang="de">Ihr Name</span><span lang="en">Your name</span></label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+              <p class="field-error" id="f-name-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="f-phone"><span lang="de">Telefon</span><span lang="en">Phone</span></label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="f-phone-hint">
+              <p class="hint" id="f-phone-hint"><span lang="de">Für kurze Rückfragen.</span><span lang="en">In case we have a quick question.</span></p>
+              <p class="field-error" id="f-phone-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="f-cake"><span lang="de">Kuchen</span><span lang="en">Cake</span></label>
+              <select id="f-cake" name="cake" required>
+                <option value="" data-de="Bitte wählen …" data-en="Please choose …" selected>Bitte wählen …</option>
+                <option value="apfel" data-de="Apfelkuchen" data-en="Apple cake (Apfelkuchen)">Apfelkuchen</option>
+                <option value="kaese" data-de="Käsekuchen" data-en="Cheesecake (Käsekuchen)">Käsekuchen</option>
+                <option value="stollen" data-de="Christstollen" data-en="Christmas Stollen (Christstollen)">Christstollen</option>
+                <option value="other" data-de="Anderer Wunsch" data-en="Something else">Anderer Wunsch</option>
+              </select>
+              <p class="field-error" id="f-cake-error" hidden></p>
+            </div>
+            <div class="field" id="size-field">
+              <label for="f-size"><span lang="de">Größe</span><span lang="en">Size</span></label>
+              <select id="f-size" name="size">
+                <option value="ganz" data-de="Ganzer Kuchen (ca. 12 Stücke)" data-en="Whole cake (about 12 slices)" selected>Ganzer Kuchen (ca. 12 Stücke)</option>
+                <option value="halb" data-de="Halber Kuchen (ca. 6 Stücke)" data-en="Half cake (about 6 slices)">Halber Kuchen (ca. 6 Stücke)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field" style="max-width:12rem">
+            <label for="f-quantity"><span lang="de">Anzahl</span><span lang="en">Quantity</span></label>
+            <input id="f-quantity" name="quantity" type="number" inputmode="numeric" min="1" max="10" value="1" required>
+            <p class="field-error" id="f-quantity-error" hidden></p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="f-date"><span lang="de">Abholtag</span><span lang="en">Pick-up day</span></label>
+              <input id="f-date" name="date" type="date" required aria-describedby="f-date-hint">
+              <p class="hint" id="f-date-hint"><span lang="de">Frühestens in zwei Tagen, nicht sonntags.</span><span lang="en">At least two days from now, not on Sundays.</span></p>
+              <p class="field-error" id="f-date-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="f-time"><span lang="de">Abholzeit</span><span lang="en">Pick-up time</span></label>
+              <input id="f-time" name="time" type="time" min="06:30" max="18:00" step="900" required aria-describedby="f-time-hint">
+              <p class="hint" id="f-time-hint"><span lang="de">Mo–Fr 6:30–18:00, Sa 7:00–13:00 Uhr.</span><span lang="en">Mon–Fri 6:30 am – 6 pm, Sat 7 am – 1 pm.</span></p>
+              <p class="field-error" id="f-time-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-message"><span lang="de">Nachricht</span><span lang="en">Message</span> <span class="optional"><span lang="de">(optional)</span><span lang="en">(optional)</span></span></label>
+            <textarea id="f-message" name="message" aria-describedby="f-message-hint"></textarea>
+            <p class="hint" id="f-message-hint"><span lang="de">Zum Beispiel Anlass, Allergien oder ein anderer Kuchenwunsch.</span><span lang="en">For example the occasion, allergies or a different cake you would like.</span></p>
+            <p class="field-error" id="f-message-error" hidden></p>
+          </div>
+
+          <div class="form-footer">
+            <button class="btn btn-primary" type="submit"><span lang="de">E-Mail vorbereiten</span><span lang="en">Prepare email</span></button>
+            <p class="hint"><span lang="de">Es wird noch nichts verschickt: Ihr E-Mail-Programm öffnet sich, und Sie senden die Bestellung selbst ab. Mehr dazu im</span><span lang="en">Nothing is sent yet: your email app opens and you send the order yourself. More about this in our</span> <a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">privacy notice</span></a>.</p>
+          </div>
+        </form>
+
+        <div class="card order-done" id="order-done" hidden tabindex="-1">
+          <h2><span lang="de">Fast geschafft!</span><span lang="en">Almost done!</span></h2>
+          <p><span lang="de">Ihr E-Mail-Programm sollte sich jetzt mit Ihrer Bestellung geöffnet haben. Bitte senden Sie die E-Mail ab. Wir melden uns so schnell wie möglich.</span><span lang="en">Your email app should now have opened with your order. Please send the email. We will get back to you as soon as we can.</span></p>
+          <p><span lang="de">Hat sich nichts geöffnet? Dann kopieren Sie den Text und schicken ihn an</span><span lang="en">Nothing opened? Copy the text and send it to</span> <a href="mailto:hallo@backstube-sonnenfeld.de">hallo@backstube-sonnenfeld.de</a>.</p>
+          <pre class="order-text" id="order-text"></pre>
+          <div class="actions">
+            <button class="btn btn-secondary" type="button" id="copy-order"><span lang="de">Text kopieren</span><span lang="en">Copy text</span></button>
+            <a class="btn btn-primary" id="reopen-mail" href="#"><span lang="de">E-Mail erneut öffnen</span><span lang="en">Open email again</span></a>
+          </div>
+          <p class="copy-feedback" id="copy-feedback" role="status"></p>
+        </div>
+      </div>
+
+      <aside class="card side-card">
+        <h2><span lang="de">Gut zu wissen</span><span lang="en">Good to know</span></h2>
+        <ul>
+          <li><span lang="de">Bitte bestellen Sie mindestens <strong>zwei Tage</strong> vorher.</span><span lang="en">Please order at least <strong>two days</strong> ahead.</span></li>
+          <li><span lang="de">Stückpreise: Apfelkuchen <span class="price" data-price="2.80">2,80&nbsp;€</span>, Käsekuchen <span class="price" data-price="3.10">3,10&nbsp;€</span>. Den Preis für ganze Kuchen nennen wir Ihnen in der Bestätigung.</span><span lang="en">Price per slice: apple cake <span class="price" data-price="2.80">2,80&nbsp;€</span>, cheesecake <span class="price" data-price="3.10">3,10&nbsp;€</span>. We will tell you the price for a whole cake when we confirm.</span></li>
+          <li><span lang="de"><strong>Christstollen</strong> backen wir nur in der Adventszeit: <span class="price" data-price="14.90">14,90&nbsp;€</span> pro Stollen.</span><span lang="en">We bake <strong>Christmas Stollen</strong> during Advent only: <span class="price" data-price="14.90">14,90&nbsp;€</span> per Stollen.</span></li>
+          <li><span lang="de">Bezahlt wird bei der Abholung im Laden.</span><span lang="en">You pay when you pick up in the shop.</span></li>
+        </ul>
+        <h2 style="margin-top:1.5rem"><span lang="de">Lieber persönlich?</span><span lang="en">Prefer to talk?</span></h2>
+        <p><span lang="de">Rufen Sie uns während der Öffnungszeiten an:</span><span lang="en">Call us during opening hours:</span><br><a href="tel:+491234567890">0123 4567890</a></p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-brand">Backstube Sonnenfeld</p>
+        <p><span lang="de">Familienbäckerei in Musterstadt – seit 1987.</span><span lang="en">Family bakery in Musterstadt – since 1987.</span></p>
+      </div>
+      <div>
+        <h2 class="footer-title"><span lang="de">Kontakt</span><span lang="en">Contact</span></h2>
+        <address>
+          Lindenstraße 12<br>12345 Musterstadt<br>
+          <a href="tel:+491234567890">0123 4567890</a><br>
+          <a href="mailto:hallo@backstube-sonnenfeld.de">hallo@backstube-sonnenfeld.de</a>
+        </address>
+      </div>
+      <div>
+        <h2 class="footer-title"><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></h2>
+        <p><span lang="de">Mo–Fr: 6:30–18:00 Uhr<br>Sa: 7:00–13:00 Uhr<br>So: geschlossen</span><span lang="en">Mon–Fri: 6:30 am – 6:00 pm<br>Sat: 7:00 am – 1:00 pm<br>Sun: closed</span></p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 Backstube Sonnenfeld · <span lang="de">Fiktive Bäckerei, Beispielseite für ein Tutorial</span><span lang="en">Fictional bakery, example site for a tutorial</span></p>
+      <ul class="footer-links">
+        <li><a href="impressum.html"><span lang="de">Impressum</span><span lang="en">Legal notice</span></a></li>
+        <li><a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

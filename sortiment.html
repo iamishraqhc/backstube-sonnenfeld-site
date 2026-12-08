@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sortiment &amp; Preise – Backstube Sonnenfeld</title>
+  <meta name="title-en" content="Our range &amp; prices – Backstube Sonnenfeld">
+  <meta name="description" content="Brot, Brötchen, Brezeln, Croissants, Kuchen und Kaffee der Backstube Sonnenfeld mit Preisen.">
+  <meta name="theme-color" content="#FFFDF8">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Picks the saved language before the page is drawn, so it doesn't flicker -->
+  <script>document.documentElement.className = 'js'; try { if (localStorage.getItem('bs-lang') === 'en') document.documentElement.lang = 'en'; } catch (e) {}</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.svg" alt="" width="44" height="44">
+        <span class="brand-name">Backstube <strong>Sonnenfeld</strong></span>
+      </a>
+      <div class="header-tools">
+        <button class="pill-button lang-switch" type="button" data-lang-switch>English</button>
+        <button class="pill-button menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-button>
+          <span class="menu-icon" aria-hidden="true"></span><span class="menu-label"><span lang="de">Menü</span><span lang="en">Menu</span></span>
+        </button>
+      </div>
+      <nav id="site-nav" class="site-nav" aria-label="Hauptmenü" data-aria-de="Hauptmenü" data-aria-en="Main menu">
+        <ul>
+        <li><a href="index.html"><span lang="de">Start</span><span lang="en">Home</span></a></li>
+        <li><a href="ueber-uns.html"><span lang="de">Über uns</span><span lang="en">About us</span></a></li>
+        <li><a href="sortiment.html" aria-current="page"><span lang="de">Sortiment</span><span lang="en">Our range</span></a></li>
+        <li><a href="oeffnungszeiten.html"><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></a></li>
+        <li><a href="bestellen.html"><span lang="de">Kuchen bestellen</span><span lang="en">Order a cake</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="page-head">
+      <div class="wrap">
+        <p class="eyebrow"><span lang="de">Sortiment</span><span lang="en">Our range</span></p>
+        <h1><span lang="de">Unser Sortiment &amp; Preise</span><span lang="en">What we bake &amp; prices</span></h1>
+        <p class="lead"><span lang="de">Alles frisch aus unserer Backstube. Kommen Sie früh, unsere Brezeln sind oft schon mittags weg.</span><span lang="en">Everything is fresh from our bakehouse. Come early: our pretzels are often gone by lunchtime.</span></p>
+        <ul class="chips" aria-label="Kategorien">
+          <li><a href="#weihnachten"><span lang="de">Weihnachten</span><span lang="en">Christmas</span></a></li>
+          <li><a href="#brot"><span lang="de">Brot</span><span lang="en">Bread</span></a></li>
+          <li><a href="#gebaeck"><span lang="de">Brötchen &amp; Gebäck</span><span lang="en">Rolls &amp; pastries</span></a></li>
+          <li><a href="#kuchen"><span lang="de">Kuchen</span><span lang="en">Cakes</span></a></li>
+          <li><a href="#kaffee"><span lang="de">Kaffee</span><span lang="en">Coffee</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <!-- ===== Christmas: delete this section (and the "Weihnachten" link above) after Christmas ===== -->
+      <section class="category" id="weihnachten" aria-labelledby="weihnachten-titel">
+        <h2 id="weihnachten-titel"><span lang="de">Zur Weihnachtszeit</span><span lang="en">For Christmas</span></h2>
+        <ul class="product-grid">
+          <li class="product card">
+            <img src="img/stollen.svg" alt="" width="200" height="150">
+            <div>
+              <h3><span lang="de">Christstollen</span><span lang="en">Christmas Stollen (Christstollen)</span></h3>
+              <p class="price-line"><span class="price" data-price="14.90">14,90&nbsp;€</span> <span class="unit"><span lang="de">pro Stollen</span><span lang="en">per Stollen</span></span></p>
+              <p class="product-desc"><span lang="de">Mit Rosinen, Orangeat und Zitronat, dick mit Puderzucker bestäubt. Nur in der Adventszeit.</span><span lang="en">With raisins and candied orange and lemon peel, dusted thickly with icing sugar. Advent season only.</span></p>
+              <p class="product-desc" style="margin-top:.5rem"><a class="text-link" href="bestellen.html?kuchen=stollen"><span lang="de">Jetzt vorbestellen →</span><span lang="en">Pre-order now →</span></a></p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <!-- ===== end Christmas ===== -->
+      <section class="category" id="brot" aria-labelledby="brot-titel">
+        <h2 id="brot-titel"><span lang="de">Brot</span><span lang="en">Bread</span></h2>
+        <ul class="product-grid">
+          <li class="product card">
+            <img src="img/sonnenkorn-brot.svg" alt="" width="200" height="150">
+            <div>
+              <h3><span lang="de">Sonnenkorn-Brot</span><span lang="en">Sonnenkorn loaf</span></h3>
+              <p class="price-line"><span class="price" data-price="4.20">4,20&nbsp;€</span> <span class="unit"><span lang="de">pro Laib</span><span lang="en">per loaf</span></span></p>
+              <p class="product-desc"><span lang="de">Unser Hausbrot mit Sonnenblumenkernen, Leinsamen und Kürbiskernen. Saftig und kräftig.</span><span lang="en">Our house loaf with sunflower, flax and pumpkin seeds. Moist and hearty.</span></p>
+            </div>
+          </li>
+          <li class="product card">
+            <img src="img/roggenbrot.svg" alt="" width="200" height="150">
+            <div>
+              <h3><span lang="de">Roggenbrot</span><span lang="en">Rye bread</span></h3>
+              <p class="price-line"><span class="price" data-price="3.80">3,80&nbsp;€</span> <span class="unit"><span lang="de">pro Laib</span><span lang="en">per loaf</span></span></p>
+              <p class="product-desc"><span lang="de">Kräftiges Roggenbrot mit Sauerteig und knuspriger Kruste.</span><span lang="en">Hearty sourdough rye bread with a crisp crust.</span></p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section class="category" id="gebaeck" aria-labelledby="gebaeck-titel">
+        <h2 id="gebaeck-titel"><span lang="de">Brötchen &amp; Gebäck</span><span lang="en">Rolls &amp; pastries</span></h2>
+        <ul class="product-grid">
+          <li class="product card">
+            <img src="img/broetchen.svg" alt="" width="200" height="150">
+            <div>
+              <h3><span lang="de">Brötchen</span><span lang="en">Bread roll (Brötchen)</span></h3>
+              <p class="price-line"><span class="price" data-price="0.45">0,45&nbsp;€</span> <span class="unit"><span lang="de">pro Stück</span><span lang="en">each</span></span></p>
+              <p class="product-desc"><span lang="de">Das klassische Weizenbrötchen, morgens frisch aus dem Ofen.</span><span lang="en">The classic white roll, fresh from the oven every morning.</span></p>
+            </div>
+          </li>
+          <li class="product card">
+            <img src="img/brezel.svg" alt="" width="200" height="150">
+            <div>
+              <h3><span lang="de">Brezel</span><span lang="en">Pretzel (Brezel)</span></h3>
+              <p class="price-line"><span class="price" data-price="0.90">0,90&nbsp;€</span> <span class="unit"><span lang="de">pro Stück</span><span lang="en">each</span></span></p>
+              <p class="product-desc"><span lang="de">Laugenbrezel mit grobem Salz: außen knusprig, innen weich.</span><span lang="en">Lye pretzel with coarse salt: crisp outside, soft inside.</span></p>
+            </div>
+          </li>
+          <li class="product card">
+            <img src="img/croissant.svg" alt="" width="200" height="150">
+            <div>
+              <h3><span lang="de">Croissant</span><span lang="en">Croissant</span></h3>
+              <p class="price-line"><span class="price" data-price="1.60">1,60&nbsp;€</span> <span class="unit"><span lang="de">pro Stück</span><span lang="en">each</span></span></p>
+              <p class="product-desc"><span lang="de">Mit Butter, in vielen feinen Schichten gefaltet.</span><span lang="en">Made with butter and folded into many flaky layers.</span></p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section class="category" id="kuchen" aria-labelledby="kuchen-titel">
+        <h2 id="kuchen-titel"><span lang="de">Kuchen</span><span lang="en">Cakes</span></h2>
+        <ul class="product-grid">
+          <li class="product card">
+            <img src="img/apfelkuchen.svg" alt="" width="200" height="150">
+            <div>
+              <h3><span lang="de">Apfelkuchen</span><span lang="en">Apple cake (Apfelkuchen)</span></h3>
+              <p class="price-line"><span class="price" data-price="2.80">2,80&nbsp;€</span> <span class="unit"><span lang="de">pro Stück</span><span lang="en">per slice</span></span></p>
+              <p class="product-desc"><span lang="de">Nach Familienrezept: saftige Äpfel auf Mürbeteig, mit Teiggitter.</span><span lang="en">Our family recipe: juicy apples on shortcrust with a lattice top.</span></p>
+            </div>
+          </li>
+          <li class="product card">
+            <img src="img/kaesekuchen.svg" alt="" width="200" height="150">
+            <div>
+              <h3><span lang="de">Käsekuchen</span><span lang="en">Cheesecake (Käsekuchen)</span></h3>
+              <p class="price-line"><span class="price" data-price="3.10">3,10&nbsp;€</span> <span class="unit"><span lang="de">pro Stück</span><span lang="en">per slice</span></span></p>
+              <p class="product-desc"><span lang="de">Cremig, mit Quark und einem Hauch Zitrone.</span><span lang="en">Creamy German cheesecake made with quark and a hint of lemon.</span></p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section class="category" id="kaffee" aria-labelledby="kaffee-titel">
+        <h2 id="kaffee-titel"><span lang="de">Kaffee</span><span lang="en">Coffee</span></h2>
+        <ul class="product-grid">
+          <li class="product card">
+            <img src="img/kaffee.svg" alt="" width="200" height="150">
+            <div>
+              <h3><span lang="de">Kaffee</span><span lang="en">Coffee</span></h3>
+              <p class="price-line"><span class="price" data-price="2.40">2,40&nbsp;€</span> <span class="unit"><span lang="de">pro Tasse</span><span lang="en">per cup</span></span></p>
+              <p class="product-desc"><span lang="de">Frisch gebrüht, auch zum Mitnehmen.</span><span lang="en">Freshly brewed, also to take away.</span></p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <p class="note"><span lang="de">Alle Preise in Euro inklusive Mehrwertsteuer. Informationen zu Allergenen und Zutaten erhalten Sie jederzeit im Laden.</span><span lang="en">All prices in euros including VAT. Please ask in the shop for information about allergens and ingredients.</span></p>
+    </div>
+
+    <div class="section">
+    <section class="wrap">
+      <div class="cta">
+        <div>
+          <h2><span lang="de">Lieber einen ganzen Kuchen?</span><span lang="en">Would you like a whole cake?</span></h2>
+          <p><span lang="de">Apfel- und Käsekuchen backen wir auch im Ganzen für Sie, bitte mindestens zwei Tage vorher bestellen.</span><span lang="en">We also bake whole apple cakes and cheesecakes. Please order at least two days ahead.</span></p>
+        </div>
+        <div class="actions"><a class="btn btn-light" href="bestellen.html"><span lang="de">Kuchen vorbestellen</span><span lang="en">Pre-order a cake</span></a></div>
+      </div>
+    </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-brand">Backstube Sonnenfeld</p>
+        <p><span lang="de">Familienbäckerei in Musterstadt – seit 1987.</span><span lang="en">Family bakery in Musterstadt – since 1987.</span></p>
+      </div>
+      <div>
+        <h2 class="footer-title"><span lang="de">Kontakt</span><span lang="en">Contact</span></h2>
+        <address>
+          Lindenstraße 12<br>12345 Musterstadt<br>
+          <a href="tel:+491234567890">0123 4567890</a><br>
+          <a href="mailto:hallo@backstube-sonnenfeld.de">hallo@backstube-sonnenfeld.de</a>
+        </address>
+      </div>
+      <div>
+        <h2 class="footer-title"><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></h2>
+        <p><span lang="de">Mo–Fr: 6:30–18:00 Uhr<br>Sa: 7:00–13:00 Uhr<br>So: geschlossen</span><span lang="en">Mon–Fri: 6:30 am – 6:00 pm<br>Sat: 7:00 am – 1:00 pm<br>Sun: closed</span></p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 Backstube Sonnenfeld · <span lang="de">Fiktive Bäckerei, Beispielseite für ein Tutorial</span><span lang="en">Fictional bakery, example site for a tutorial</span></p>
+      <ul class="footer-links">
+        <li><a href="impressum.html"><span lang="de">Impressum</span><span lang="en">Legal notice</span></a></li>
+        <li><a href="datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
